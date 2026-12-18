@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.vercel
+.DS_Store
+
+.vercel
+.env*
